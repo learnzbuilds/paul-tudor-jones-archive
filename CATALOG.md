@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-12 indexed documents and 37 stories. Generated December 13, 2026.
+12 indexed documents and 41 stories. Generated December 13, 2026.
 
 ## Letters and Essays (1)
 
@@ -36,6 +36,6 @@
 | 1988-01-01 | [Robin Hood Foundation](04-philanthropy/1988-01-01-robin-hood-foundation.md) | philanthropy | [Bridgespan](https://www.bridgespan.org/insights/Paul-Tudor-Jones/The-day-after-the-crash-Paul-Tudor-Jones-made-a-m) |
 | 2013-01-01 | [JUST Capital](04-philanthropy/2013-01-01-just-capital.md) | philanthropy | [CNBC](https://www.cnbc.com/2018/03/14/paul-tudor-jones-ii-delivering-alpha.html) |
 
-## Stories (37)
+## Stories (41)
 
 See [09-stories-and-personal-accounts/README.md](09-stories-and-personal-accounts/README.md).

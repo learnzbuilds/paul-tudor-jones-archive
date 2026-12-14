@@ -8,12 +8,12 @@ Most stories are Jones's own, told to Jack Schwager, Tony Robbins and interviewe
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**37 episodes** across 2 sections.
+**41 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (19)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (23)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -46,8 +46,10 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1960s | Fishing with his dad and brother | Jones's firsthand account · podcast | His father took him and his brother fishing from age eight or nine; he lived for weekends in the woods. | [Math & Magic transcript](https://www.iheart.com/podcast/1119-math-magic-stories-from-t-31150153/episode/paul-tudor-jones-all-i-55795526/) |
 | 1960s | A family of bridge players | Jones's firsthand account | His family were a long line of bridge players, and as a kid he played every game there was. | [Math & Magic transcript](https://www.iheart.com/podcast/1119-math-magic-stories-from-t-31150153/episode/paul-tudor-jones-all-i-55795526/) |
 | 1960s | Copy editor at his father's paper | Jones's firsthand account | He worked as copy editor and front-page editor at his father's small Memphis paper and says newspaper writing taught him to put the conclusion first. | [Finwistic summary](https://www.finwistic.com/person/paul-tudor-jones) · [Invest Like the Best notes](https://podcastnotes.org/investors-field-guide/legendary-trader-paul-tudor-jones-on-ai-risk-bubbles-and-buffett-invest-like-the-best-with-patrick-oshaughnessy/) |
+| 1960s–70s | Working the desk at the family paper | Profile | Jones worked the desk at The Daily News, his father's Memphis paper, through high school and took summer journalism courses at Memphis State. | [Sean Perry](https://seanperry.substack.com/p/eagle) · [Wikipedia](https://en.wikipedia.org/wiki/Paul_Tudor_Jones) |
 | 1970s | Paul Eagle, college columnist | Reference entry | To help pay for UVA, Jones wrote for his family's Memphis paper, The Daily News, under the pen name Paul Eagle. | [Wikipedia](https://en.wikipedia.org/wiki/Paul_Tudor_Jones) |
 | 1970s | UVA welterweight boxing champ | Profile | At UVA he was the school's welterweight boxing champion. | [TraderLion](https://traderlion.com/quotes/paul-tudor-jones-quotes/) |
+| 1970s | Welterweight champ and fraternity president | Reference entry | At UVA he won the welterweight boxing title and served as president of Sigma Alpha Epsilon. | [Wikipedia](https://en.wikipedia.org/wiki/Paul_Tudor_Jones) |
 | 1972 | Steered to UVA by his father | Jones's firsthand account · 2000 interview | His father went to Virginia Law and steered him to UVA, where he majored in economics and had a great time. | [Hedge Fund Alpha archive](https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/) |
 | 1979 | 'Sold!' from across the pit | Jones's firsthand account · Market Wizards | Long about 400 July cotton contracts, Jones told his broker to bid 82.90 for 100 more as bravado. The Refco broker came running across the pit screaming 'Sold!' The trade went badly. | [Market Wizards excerpt](https://dokumen.pub/market-wizards-interviews-with-top-traders-0135560934.html) · [Blog excerpt](http://paul-tudor-jones-market-wizards.blogspot.com/2008/09/paul-tudor-jones-art-of-aggressive.html) |
 | 1979 | Losing two-thirds, then trading scared | Book profile | The cotton trade cost him about 65% of his and his customers' equity, after he'd been up around 300%; he nearly quit and came back thinking about losing money first. | [7 Circles](https://the7circles.uk/paul-tudor-jones-art-aggressive-trading/) · [Market Wizards PDF](https://www.valueplays.net/wp-content/uploads/41775536-Market-Wizards.pdf) |
@@ -55,9 +57,11 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1982 | Left a month before the wedding | Jones's firsthand account · Buckley School speech | Jones told schoolboys that in 1982 his fiancée's father called a month before the wedding to say she wanted a break; he called it failure chasing him onto the right road. | [The Reformed Broker](https://thereformedbroker.com/2011/03/22/paul-tudor-jones-failure-chases-you-onto-the-right-road/) |
 | 1986 | A Sunday night 60 Minutes segment | Reporting · CBS | One Sunday in 1986 Jones watched a 60 Minutes story about a millionaire who adopted an inner-city class and decided to do the same. | [CBS News](https://www.cbsnews.com/news/60-minutes-story-inspired-billion-dollar-charity/) |
 | 1986 | Calling Eugene Lang the next day | Jones's firsthand account | Seeing Lang promise a Harlem class free college on 60 Minutes, Jones recognized a photo negative of his Curb Market rescue and called Lang the next day. | [Finwistic summary](https://www.finwistic.com/person/paul-tudor-jones) |
+| 1990s | Tarpon fishing next door to George Barley | Reporting · Chronicle of Philanthropy | Jones and Barley owned neighboring homes in Islamorada in the Florida Keys and fished tarpon together before founding the Everglades Foundation. | [Chronicle of Philanthropy](https://www.philanthropy.com/news/the-nonprofit-at-the-heart-of-a-collision-among-science-politics-business-and-big-philanthropy/) |
 | 1992 | Watching the Florida Bay fishery die | Reporting | Jones and George Barley started the Everglades Foundation after seeing the Florida Bay fishery collapse in 1992. | [InfluenceWatch](https://www.influencewatch.org/non-profit/everglades-foundation/) · [Everglades Foundation history](https://www.evergladesfoundation.org/post/the-history-of-everglades-restoration) |
 | 2000-01-13 | Interview in his Greenwich office | Recorded interview | In a 2000 interview at his Greenwich office he retraced Memphis University School, UVA and going to work for Eli Tullis, a fellow Virginia grad. | [Hedge Fund Alpha archive](https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/) |
 | 2009 | Telling the Tullis story to schoolkids | Recorded speech | Jones told the story of being fired by Eli Tullis in a 2009 speech to graduates of The Buckley School. | [TrailingStopLoss summary](https://trailingstoploss.com/traders/paul-tudor-jones/) |
+| 2010s | 'Alive today because of Virginia basketball' | Jones's firsthand account · UVA Today | Jones joked that his father Jack, who lived to 100, was kept going by Virginia basketball and the Memphis Grizzlies. | [UVA Today](https://news.virginia.edu/node/302511) |
 | 2011 | Lady Gaga at the gala | Reporting | Robin Hood's 2011 gala had Lady Gaga onstage and raised $47.4 million in one night. | [Octa Finance](https://www.octafinance.com/paul-tudor-jones/) |
 | 2015 | Learn to write or I'll rip up your memo | Bloomberg headline | Bloomberg reported that Jones told Tudor staff to learn to write well or he'd rip up their memos. | [Wikipedia (Tudor), citing Bloomberg](https://en.wikipedia.org/wiki/Tudor_Investment_Corporation) |
 | family | A daughter in the Zac Brown Band | Reference entry | His oldest daughter, Caroline Jones, is a country-pop singer who plays with the Zac Brown Band; Jones has encouraged his daughters to learn macro trading. | [Kiddle (from Wikipedia)](https://kids.kiddle.co/Paul_Tudor_Jones) |

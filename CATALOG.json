@@ -3,7 +3,7 @@
  "author": "Paul Tudor Jones II",
  "generated": "December 13, 2026",
  "total_documents": 12,
- "total_stories": 37,
+ "total_stories": 41,
  "by_folder": {
   "01-letters-and-essays": 1,
   "02-talks": 3,
@@ -488,6 +488,47 @@
    "sources": [
     "https://www.influencewatch.org/non-profit/everglades-foundation/",
     "https://www.evergladesfoundation.org/post/the-history-of-everglades-restoration"
+   ]
+  },
+  {
+   "date": "1960s–70s",
+   "episode": "Working the desk at the family paper",
+   "status": "Profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones worked the desk at The Daily News, his father's Memphis paper, through high school and took summer journalism courses at Memphis State.",
+   "sources": [
+    "https://seanperry.substack.com/p/eagle",
+    "https://en.wikipedia.org/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Welterweight champ and fraternity president",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At UVA he won the welterweight boxing title and served as president of Sigma Alpha Epsilon.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "2010s",
+   "episode": "'Alive today because of Virginia basketball'",
+   "status": "Jones's firsthand account · UVA Today",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones joked that his father Jack, who lived to 100, was kept going by Virginia basketball and the Memphis Grizzlies.",
+   "sources": [
+    "https://news.virginia.edu/node/302511"
+   ]
+  },
+  {
+   "date": "1990s",
+   "episode": "Tarpon fishing next door to George Barley",
+   "status": "Reporting · Chronicle of Philanthropy",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones and Barley owned neighboring homes in Islamorada in the Florida Keys and fished tarpon together before founding the Everglades Foundation.",
+   "sources": [
+    "https://www.philanthropy.com/news/the-nonprofit-at-the-heart-of-a-collision-among-science-politics-business-and-big-philanthropy/"
    ]
   }
  ]

@@ -5,12 +5,12 @@ A structured Markdown index of Paul Tudor Jones's public record: the 1987 docume
 ## Browse the archive
 
 - [Catalog](CATALOG.md) for every indexed talk, letter, interview and book.
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 37 episodes with verification status and sources.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 41 episodes with verification status and sources.
 
 ## Archive statistics
 
 - **Indexed documents:** 12 Markdown files with YAML frontmatter
-- **Stories:** 37 sourced episodes
+- **Stories:** 41 sourced episodes
 - **Time span:** 1987–2026
 - **Machine-readable index:** [`CATALOG.json`](CATALOG.json) and [`CATALOG.md`](CATALOG.md)
 
@@ -22,7 +22,7 @@ A structured Markdown index of Paul Tudor Jones's public record: the 1987 docume
 | [`02-talks/`](02-talks/) | Talks and Speeches | 3 |
 | [`03-interviews-and-film/`](03-interviews-and-film/) | Interviews, Books and Film | 6 |
 | [`04-philanthropy/`](04-philanthropy/) | Philanthropy | 2 |
-| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 37 stories |
+| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 41 stories |
 
 ## Metadata schema (YAML frontmatter)
 
