@@ -3,7 +3,7 @@
  "author": "Paul Tudor Jones II",
  "generated": "December 13, 2026",
  "total_documents": 12,
- "total_stories": 25,
+ "total_stories": 31,
  "by_folder": {
   "01-letters-and-essays": 1,
   "02-talks": 3,
@@ -363,6 +363,68 @@
    "summary": "His oldest daughter, Caroline Jones, is a country-pop singer who plays with the Zac Brown Band; Jones has encouraged his daughters to learn macro trading.",
    "sources": [
     "https://kids.kiddle.co/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1957",
+   "episode": "Lost at the Curb Market",
+   "status": "Jones's firsthand account · podcast",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At about two and a half, Jones got separated from his mother at Memphis's outdoor Curb Market. An elderly Black man took his hand and walked the aisles until they found her, then refused her $5: 'I know you'd do that for my child, too.' Jones called it the root of his giving.",
+   "sources": [
+    "https://podcastnotes.org/investors-field-guide/legendary-trader-paul-tudor-jones-on-ai-risk-bubbles-and-buffett-invest-like-the-best-with-patrick-oshaughnessy/",
+    "https://www.finwistic.com/person/paul-tudor-jones"
+   ]
+  },
+  {
+   "date": "1986",
+   "episode": "Calling Eugene Lang the next day",
+   "status": "Jones's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Seeing Lang promise a Harlem class free college on 60 Minutes, Jones recognized a photo negative of his Curb Market rescue and called Lang the next day.",
+   "sources": [
+    "https://www.finwistic.com/person/paul-tudor-jones"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "Fishing with his dad and brother",
+   "status": "Jones's firsthand account · podcast",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His father took him and his brother fishing from age eight or nine; he lived for weekends in the woods.",
+   "sources": [
+    "https://www.iheart.com/podcast/1119-math-magic-stories-from-t-31150153/episode/paul-tudor-jones-all-i-55795526/"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "A family of bridge players",
+   "status": "Jones's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His family were a long line of bridge players, and as a kid he played every game there was.",
+   "sources": [
+    "https://www.iheart.com/podcast/1119-math-magic-stories-from-t-31150153/episode/paul-tudor-jones-all-i-55795526/"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "Copy editor at his father's paper",
+   "status": "Jones's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He worked as copy editor and front-page editor at his father's small Memphis paper and says newspaper writing taught him to put the conclusion first.",
+   "sources": [
+    "https://www.finwistic.com/person/paul-tudor-jones",
+    "https://podcastnotes.org/investors-field-guide/legendary-trader-paul-tudor-jones-on-ai-risk-bubbles-and-buffett-invest-like-the-best-with-patrick-oshaughnessy/"
+   ]
+  },
+  {
+   "date": "1972",
+   "episode": "Steered to UVA by his father",
+   "status": "Jones's firsthand account · 2000 interview",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His father went to Virginia Law and steered him to UVA, where he majored in economics and had a great time.",
+   "sources": [
+    "https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/"
    ]
   }
  ]
