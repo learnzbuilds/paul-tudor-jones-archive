@@ -1,0 +1,299 @@
+{
+ "name": "Paul Tudor Jones Archive",
+ "author": "Paul Tudor Jones II",
+ "generated": "December 13, 2026",
+ "total_documents": 12,
+ "total_stories": 18,
+ "by_folder": {
+  "01-letters-and-essays": 1,
+  "02-talks": 3,
+  "03-interviews-and-film": 6,
+  "04-philanthropy": 2
+ },
+ "documents": [
+  {
+   "title": "Trader (PBS documentary)",
+   "date": "1987-01-01",
+   "category": "film",
+   "source": "Profile post summarizing the film",
+   "url": "https://il.linkedin.com/in/adam-rubin-profile",
+   "path": "03-interviews-and-film/1987-01-01-trader-pbs-documentary.md"
+  },
+  {
+   "title": "Robin Hood Foundation",
+   "date": "1988-01-01",
+   "category": "philanthropy",
+   "source": "Bridgespan",
+   "url": "https://www.bridgespan.org/insights/Paul-Tudor-Jones/The-day-after-the-crash-Paul-Tudor-Jones-made-a-m",
+   "path": "04-philanthropy/1988-01-01-robin-hood-foundation.md"
+  },
+  {
+   "title": "Market Wizards: The Art of Aggressive Trading (Jack Schwager)",
+   "date": "1989-01-01",
+   "category": "book",
+   "source": "Market Wizards excerpt",
+   "url": "https://www.turtletrader.com/?p=1933",
+   "path": "03-interviews-and-film/1989-01-01-market-wizards-the-art-of-aggressive-trading-jack-schwager.md"
+  },
+  {
+   "title": "Speech recalling the 1976 cotton pit",
+   "date": "2010-01-01",
+   "category": "speech",
+   "source": "A Letter a Day #60",
+   "url": "https://aletteraday.substack.com/p/letter-60-paul-tudor-jones-2010?open=false",
+   "path": "02-talks/2010-01-01-speech-recalling-the-1976-cotton-pit.md"
+  },
+  {
+   "title": "JUST Capital",
+   "date": "2013-01-01",
+   "category": "philanthropy",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2018/03/14/paul-tudor-jones-ii-delivering-alpha.html",
+   "path": "04-philanthropy/2013-01-01-just-capital.md"
+  },
+  {
+   "title": "Money: Master the Game interview (Tony Robbins)",
+   "date": "2014-11-01",
+   "category": "interview",
+   "source": "TraderLion quotes",
+   "url": "https://traderlion.com/quotes/paul-tudor-jones-quotes/",
+   "path": "03-interviews-and-film/2014-11-01-money-master-the-game-interview-tony-robbins.md"
+  },
+  {
+   "title": "Why we need to rethink capitalism (TED2015)",
+   "date": "2015-03-01",
+   "category": "talk",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones",
+   "path": "02-talks/2015-03-01-why-we-need-to-rethink-capitalism-ted2015.md"
+  },
+  {
+   "title": "A dozen things learned from Paul Tudor Jones (25iq)",
+   "date": "2015-07-25",
+   "category": "profile",
+   "source": "25iq",
+   "url": "https://25iq.com/2015/07/25/a-dozen-things-ive-learned-from-paul-tudor-jones-about-investing-and-trading",
+   "path": "03-interviews-and-film/2015-07-25-a-dozen-things-learned-from-paul-tudor-jones-25iq.md"
+  },
+  {
+   "title": "Institutional Investor interview",
+   "date": "2016-04-26",
+   "category": "interview",
+   "source": "Climateer Investing repost",
+   "url": "https://climateerinvest.blogspot.com/2016/04/global-macro-paul-tudor-jones-interview.html?m=1",
+   "path": "03-interviews-and-film/2016-04-26-institutional-investor-interview.md"
+  },
+  {
+   "title": "Delivering Alpha profile",
+   "date": "2018-03-14",
+   "category": "talk",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2018/03/14/paul-tudor-jones-ii-delivering-alpha.html",
+   "path": "02-talks/2018-03-14-delivering-alpha-profile.md"
+  },
+  {
+   "title": "The Great Monetary Inflation (investor letter)",
+   "date": "2020-05-07",
+   "category": "letter",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/hedge-fund-pioneer-turns-bullish-on-bitcoin-amid-unprecedented-monetary-inflation/",
+   "path": "01-letters-and-essays/2020-05-07-the-great-monetary-inflation-investor-letter.md"
+  },
+  {
+   "title": "Colossus podcast",
+   "date": "2026-02-20",
+   "category": "interview",
+   "source": "Apple Podcasts",
+   "url": "https://podcasts.apple.com/ms/channel/colossus/id6442675675",
+   "path": "03-interviews-and-film/2026-02-20-colossus-podcast.md"
+  }
+ ],
+ "stories": [
+  {
+   "date": "1976",
+   "episode": "Uncle Billy sends him to Eli Tullis",
+   "status": "Jones's firsthand account · Market Wizards",
+   "group": "Stories",
+   "summary": "After UVA, his uncle, cotton merchant Billy Dunavant, sent him to Eli Tullis in New Orleans, the best trader he knew, who hired him for the New York Cotton Exchange floor.",
+   "sources": [
+    "https://www.turtletrader.com/?p=1933",
+    "https://EN.wikipedia.com/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1976",
+   "episode": "A confounded newcomer in the cotton pit",
+   "status": "Jones's firsthand account · speech",
+   "group": "Stories",
+   "summary": "Jones remembers his first hot summer morning in the cotton pit, completely lost.",
+   "sources": [
+    "https://aletteraday.substack.com/p/letter-60-paul-tudor-jones-2010?open=false"
+   ]
+  },
+  {
+   "date": "1978",
+   "episode": "'Son, you are fired!'",
+   "status": "Jones's firsthand account",
+   "group": "Stories",
+   "summary": "After a night out in New Orleans, Jones fell asleep manning the phones and woke to Tullis firing him.",
+   "sources": [
+    "https://blog.habrador.com/2011/08/paul-tudor-jones-losers-average-losers.html",
+    "https://EN.wikipedia.com/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Tullis charms the Junior League while losing",
+   "status": "Jones's firsthand account",
+   "group": "Stories",
+   "summary": "Jones watched Tullis host the New Orleans Junior League at lunch, gracious and calm, on a day the cotton market was massacring him. It taught him emotional control.",
+   "sources": [
+    "https://climateerinvest.blogspot.com/2016/04/global-macro-paul-tudor-jones-interview.html?m=1",
+    "https://issuu.com/sionex1/docs/instapdf.in-market-wizards-325/s/13629984"
+   ]
+  },
+  {
+   "date": "1979",
+   "episode": "'If you want to go to the bathroom, do it right here'",
+   "status": "Jones's firsthand account",
+   "group": "Stories",
+   "summary": "Trapped on the wrong side of a cotton trade, he was told by the trader beside him not to leave the pit.",
+   "sources": [
+    "https://blog.habrador.com/2011/08/paul-tudor-jones-losers-average-losers.html"
+   ]
+  },
+  {
+   "date": "1979",
+   "episode": "'Mr. Stupid, why risk everything on one trade?'",
+   "status": "Jones's firsthand account · Market Wizards",
+   "group": "Stories",
+   "summary": "After a near-ruinous cotton position, Jones asked himself why he would make life a pursuit of pain and became obsessed with defense.",
+   "sources": [
+    "https://traderlion.com/?p=100824"
+   ]
+  },
+  {
+   "date": "1980",
+   "episode": "Founding Tudor at 25",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "Jones started Tudor Investment Corporation in 1980; Dunavant and Tullis were among the first clients.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "Losers average losers",
+   "status": "Jones's firsthand account",
+   "group": "Stories",
+   "summary": "A sign on his wall reads 'Losers Average Losers' to stop him adding to bad trades.",
+   "sources": [
+    "https://blog.habrador.com/2011/08/paul-tudor-jones-losers-average-losers.html"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "Splitting orders across brokers",
+   "status": "Jones's firsthand account · Market Wizards",
+   "group": "Stories",
+   "summary": "Because the pit knew when he traded, he split orders, 116 contracts to one broker and 184 to another, with at least four brokers in each pit.",
+   "sources": [
+    "https://www.rankia.com/blog/contrarian-investing/731368-paul-tudor-arte-trading-agresivo"
+   ]
+  },
+  {
+   "date": "1987",
+   "episode": "Overlaying 1929",
+   "status": "Reference entry · reporting",
+   "group": "Stories",
+   "summary": "Peter Borish mapped the 1987 market onto the run-up to 1929, and the analog pointed to October.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Tudor_Jones",
+    "https://coingape.com/paul-tudor-jones-crypto-dad/amp"
+   ]
+  },
+  {
+   "date": "1987-10-19",
+   "episode": "Tripling his money on Black Monday",
+   "status": "Reference entry",
+   "group": "Stories",
+   "summary": "Tudor's fund returned about 126% after fees in 1987, roughly $100 million, much of it from shorts during the crash.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1987-10",
+   "episode": "Flat at the very top",
+   "status": "Jones's firsthand account",
+   "group": "Stories",
+   "summary": "Asked by Tony Robbins about 1987, Jones said the market had broken its 200-day moving average and he was flat at the top.",
+   "sources": [
+    "https://www.turtletrader.com/?p=1933",
+    "https://traderlion.com/quotes/paul-tudor-jones-quotes/"
+   ]
+  },
+  {
+   "date": "1987-10",
+   "episode": "Making a mint and finding a mission",
+   "status": "Reported account",
+   "group": "Stories",
+   "summary": "The day after the crash, aware of how many others were ruined, Jones and friends set out to repay a felt debt, and Robin Hood began.",
+   "sources": [
+    "https://www.bridgespan.org/insights/Paul-Tudor-Jones/The-day-after-the-crash-Paul-Tudor-Jones-made-a-m"
+   ]
+  },
+  {
+   "date": "1988",
+   "episode": "Building Robin Hood",
+   "status": "Reported account",
+   "group": "Stories",
+   "summary": "Finding no organization doing what he wanted for poor New Yorkers, he founded one with a trader's eye for results.",
+   "sources": [
+    "https://www.bridgespan.org/insights/paul-tudor-jones"
+   ]
+  },
+  {
+   "date": "1990",
+   "episode": "Shorting Japan",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "A couple of years after 1987, Jones shorted Japanese stocks just before that market collapsed.",
+   "sources": [
+    "https://www.coindesk.com/hedge-fund-pioneer-turns-bullish-on-bitcoin-amid-unprecedented-monetary-inflation/"
+   ]
+  },
+  {
+   "date": "2000s",
+   "episode": "Saving UVA students from business school",
+   "status": "Jones's firsthand account",
+   "group": "Stories",
+   "summary": "Teaching an undergraduate class at UVA, Jones tells students he will save them from business school with one rule: get out of anything below its 200-day average.",
+   "sources": [
+    "https://25iq.com/2015/07/25/a-dozen-things-ive-learned-from-paul-tudor-jones-about-investing-and-trading"
+   ]
+  },
+  {
+   "date": "2020-05",
+   "episode": "'The fastest horse'",
+   "status": "Investor letter · reporting",
+   "group": "Stories",
+   "summary": "In The Great Monetary Inflation Jones said that if forced to forecast, his bet for the best inflation hedge was bitcoin, and he held 1–2% of his wealth in it.",
+   "sources": [
+    "https://cointelegraph.com/sponsored/special-projects/top-people-in-crypto-and-blockchain/2021/paul-tudor-jones/",
+    "https://www.thenewslens.com/article/135956"
+   ]
+  },
+  {
+   "date": "2026-02",
+   "episode": "Kill 'em with kindness",
+   "status": "Recorded podcast chapters",
+   "group": "Stories",
+   "summary": "On Colossus Jones covered his love of games, the four parts of a great life, and why he tries to kill people with kindness.",
+   "sources": [
+    "https://www.podbean.com/media/share/dir-vn4c4-2d3a57a7"
+   ]
+  }
+ ]
+}
