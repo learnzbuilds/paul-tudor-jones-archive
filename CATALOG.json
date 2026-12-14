@@ -3,7 +3,7 @@
  "author": "Paul Tudor Jones II",
  "generated": "December 13, 2026",
  "total_documents": 12,
- "total_stories": 18,
+ "total_stories": 25,
  "by_folder": {
   "01-letters-and-essays": 1,
   "02-talks": 3,
@@ -293,6 +293,76 @@
    "summary": "On Colossus Jones covered his love of games, the four parts of a great life, and why he tries to kill people with kindness.",
    "sources": [
     "https://www.podbean.com/media/share/dir-vn4c4-2d3a57a7"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Paul Eagle, college columnist",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "To help pay for UVA, Jones wrote for his family's Memphis paper, The Daily News, under the pen name Paul Eagle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Tudor_Jones"
+   ]
+  },
+  {
+   "date": "1986",
+   "episode": "A Sunday night 60 Minutes segment",
+   "status": "Reporting · CBS",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "One Sunday in 1986 Jones watched a 60 Minutes story about a millionaire who adopted an inner-city class and decided to do the same.",
+   "sources": [
+    "https://www.cbsnews.com/news/60-minutes-story-inspired-billion-dollar-charity/"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "The class he adopted didn't improve",
+   "status": "Jones's firsthand account · CBS",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones said he threw everything at his adopted class, summer trips and after-school help, but after five years their grades were no better than average; that failure shaped Robin Hood's results focus.",
+   "sources": [
+    "https://www.cbsnews.com/news/modern-day-robin-hood/"
+   ]
+  },
+  {
+   "date": "2009",
+   "episode": "Telling the Tullis story to schoolkids",
+   "status": "Recorded speech",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones told the story of being fired by Eli Tullis in a 2009 speech to graduates of The Buckley School.",
+   "sources": [
+    "https://trailingstoploss.com/traders/paul-tudor-jones/"
+   ]
+  },
+  {
+   "date": "2015",
+   "episode": "Learn to write or I'll rip up your memo",
+   "status": "Bloomberg headline",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Bloomberg reported that Jones told Tudor staff to learn to write well or he'd rip up their memos.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tudor_Investment_Corporation"
+   ]
+  },
+  {
+   "date": "2011",
+   "episode": "Lady Gaga at the gala",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Robin Hood's 2011 gala had Lady Gaga onstage and raised $47.4 million in one night.",
+   "sources": [
+    "https://www.octafinance.com/paul-tudor-jones/"
+   ]
+  },
+  {
+   "date": "family",
+   "episode": "A daughter in the Zac Brown Band",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His oldest daughter, Caroline Jones, is a country-pop singer who plays with the Zac Brown Band; Jones has encouraged his daughters to learn macro trading.",
+   "sources": [
+    "https://kids.kiddle.co/Paul_Tudor_Jones"
    ]
   }
  ]
