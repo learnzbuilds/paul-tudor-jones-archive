@@ -3,7 +3,7 @@
  "author": "Paul Tudor Jones II",
  "generated": "December 13, 2026",
  "total_documents": 12,
- "total_stories": 31,
+ "total_stories": 35,
  "by_folder": {
   "01-letters-and-essays": 1,
   "02-talks": 3,
@@ -423,6 +423,48 @@
    "status": "Jones's firsthand account · 2000 interview",
    "group": "Small moments: neighbors, family, coworkers, chance meetings",
    "summary": "His father went to Virginia Law and steered him to UVA, where he majored in economics and had a great time.",
+   "sources": [
+    "https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/"
+   ]
+  },
+  {
+   "date": "1979",
+   "episode": "'Sold!' from across the pit",
+   "status": "Jones's firsthand account · Market Wizards",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Long about 400 July cotton contracts, Jones told his broker to bid 82.90 for 100 more as bravado. The Refco broker came running across the pit screaming 'Sold!' The trade went badly.",
+   "sources": [
+    "https://dokumen.pub/market-wizards-interviews-with-top-traders-0135560934.html",
+    "http://paul-tudor-jones-market-wizards.blogspot.com/2008/09/paul-tudor-jones-art-of-aggressive.html"
+   ]
+  },
+  {
+   "date": "1979",
+   "episode": "Losing two-thirds, then trading scared",
+   "status": "Book profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "The cotton trade cost him about 65% of his and his customers' equity, after he'd been up around 300%; he nearly quit and came back thinking about losing money first.",
+   "sources": [
+    "https://the7circles.uk/paul-tudor-jones-art-aggressive-trading/",
+    "https://www.valueplays.net/wp-content/uploads/41775536-Market-Wizards.pdf"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "UVA welterweight boxing champ",
+   "status": "Profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At UVA he was the school's welterweight boxing champion.",
+   "sources": [
+    "https://traderlion.com/quotes/paul-tudor-jones-quotes/"
+   ]
+  },
+  {
+   "date": "2000-01-13",
+   "episode": "Interview in his Greenwich office",
+   "status": "Recorded interview",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In a 2000 interview at his Greenwich office he retraced Memphis University School, UVA and going to work for Eli Tullis, a fellow Virginia grad.",
    "sources": [
     "https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/"
    ]

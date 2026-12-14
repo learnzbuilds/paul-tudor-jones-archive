@@ -8,12 +8,12 @@ Most stories are Jones's own, told to Jack Schwager, Tony Robbins and interviewe
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**31 episodes** across 2 sections.
+**35 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (13)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (17)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -47,10 +47,14 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1960s | A family of bridge players | Jones's firsthand account | His family were a long line of bridge players, and as a kid he played every game there was. | [Math & Magic transcript](https://www.iheart.com/podcast/1119-math-magic-stories-from-t-31150153/episode/paul-tudor-jones-all-i-55795526/) |
 | 1960s | Copy editor at his father's paper | Jones's firsthand account | He worked as copy editor and front-page editor at his father's small Memphis paper and says newspaper writing taught him to put the conclusion first. | [Finwistic summary](https://www.finwistic.com/person/paul-tudor-jones) · [Invest Like the Best notes](https://podcastnotes.org/investors-field-guide/legendary-trader-paul-tudor-jones-on-ai-risk-bubbles-and-buffett-invest-like-the-best-with-patrick-oshaughnessy/) |
 | 1970s | Paul Eagle, college columnist | Reference entry | To help pay for UVA, Jones wrote for his family's Memphis paper, The Daily News, under the pen name Paul Eagle. | [Wikipedia](https://en.wikipedia.org/wiki/Paul_Tudor_Jones) |
+| 1970s | UVA welterweight boxing champ | Profile | At UVA he was the school's welterweight boxing champion. | [TraderLion](https://traderlion.com/quotes/paul-tudor-jones-quotes/) |
 | 1972 | Steered to UVA by his father | Jones's firsthand account · 2000 interview | His father went to Virginia Law and steered him to UVA, where he majored in economics and had a great time. | [Hedge Fund Alpha archive](https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/) |
+| 1979 | 'Sold!' from across the pit | Jones's firsthand account · Market Wizards | Long about 400 July cotton contracts, Jones told his broker to bid 82.90 for 100 more as bravado. The Refco broker came running across the pit screaming 'Sold!' The trade went badly. | [Market Wizards excerpt](https://dokumen.pub/market-wizards-interviews-with-top-traders-0135560934.html) · [Blog excerpt](http://paul-tudor-jones-market-wizards.blogspot.com/2008/09/paul-tudor-jones-art-of-aggressive.html) |
+| 1979 | Losing two-thirds, then trading scared | Book profile | The cotton trade cost him about 65% of his and his customers' equity, after he'd been up around 300%; he nearly quit and came back thinking about losing money first. | [7 Circles](https://the7circles.uk/paul-tudor-jones-art-aggressive-trading/) · [Market Wizards PDF](https://www.valueplays.net/wp-content/uploads/41775536-Market-Wizards.pdf) |
 | 1980s | The class he adopted didn't improve | Jones's firsthand account · CBS | Jones said he threw everything at his adopted class, summer trips and after-school help, but after five years their grades were no better than average; that failure shaped Robin Hood's results focus. | [CBS News](https://www.cbsnews.com/news/modern-day-robin-hood/) |
 | 1986 | A Sunday night 60 Minutes segment | Reporting · CBS | One Sunday in 1986 Jones watched a 60 Minutes story about a millionaire who adopted an inner-city class and decided to do the same. | [CBS News](https://www.cbsnews.com/news/60-minutes-story-inspired-billion-dollar-charity/) |
 | 1986 | Calling Eugene Lang the next day | Jones's firsthand account | Seeing Lang promise a Harlem class free college on 60 Minutes, Jones recognized a photo negative of his Curb Market rescue and called Lang the next day. | [Finwistic summary](https://www.finwistic.com/person/paul-tudor-jones) |
+| 2000-01-13 | Interview in his Greenwich office | Recorded interview | In a 2000 interview at his Greenwich office he retraced Memphis University School, UVA and going to work for Eli Tullis, a fellow Virginia grad. | [Hedge Fund Alpha archive](https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/) |
 | 2009 | Telling the Tullis story to schoolkids | Recorded speech | Jones told the story of being fired by Eli Tullis in a 2009 speech to graduates of The Buckley School. | [TrailingStopLoss summary](https://trailingstoploss.com/traders/paul-tudor-jones/) |
 | 2011 | Lady Gaga at the gala | Reporting | Robin Hood's 2011 gala had Lady Gaga onstage and raised $47.4 million in one night. | [Octa Finance](https://www.octafinance.com/paul-tudor-jones/) |
 | 2015 | Learn to write or I'll rip up your memo | Bloomberg headline | Bloomberg reported that Jones told Tudor staff to learn to write well or he'd rip up their memos. | [Wikipedia (Tudor), citing Bloomberg](https://en.wikipedia.org/wiki/Tudor_Investment_Corporation) |
