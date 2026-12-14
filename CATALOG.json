@@ -3,7 +3,7 @@
  "author": "Paul Tudor Jones II",
  "generated": "December 13, 2026",
  "total_documents": 12,
- "total_stories": 35,
+ "total_stories": 37,
  "by_folder": {
   "01-letters-and-essays": 1,
   "02-talks": 3,
@@ -467,6 +467,27 @@
    "summary": "In a 2000 interview at his Greenwich office he retraced Memphis University School, UVA and going to work for Eli Tullis, a fellow Virginia grad.",
    "sources": [
     "https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/"
+   ]
+  },
+  {
+   "date": "1982",
+   "episode": "Left a month before the wedding",
+   "status": "Jones's firsthand account · Buckley School speech",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones told schoolboys that in 1982 his fiancée's father called a month before the wedding to say she wanted a break; he called it failure chasing him onto the right road.",
+   "sources": [
+    "https://thereformedbroker.com/2011/03/22/paul-tudor-jones-failure-chases-you-onto-the-right-road/"
+   ]
+  },
+  {
+   "date": "1992",
+   "episode": "Watching the Florida Bay fishery die",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Jones and George Barley started the Everglades Foundation after seeing the Florida Bay fishery collapse in 1992.",
+   "sources": [
+    "https://www.influencewatch.org/non-profit/everglades-foundation/",
+    "https://www.evergladesfoundation.org/post/the-history-of-everglades-restoration"
    ]
   }
  ]

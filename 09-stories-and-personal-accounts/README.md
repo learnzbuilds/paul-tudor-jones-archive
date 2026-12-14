@@ -8,12 +8,12 @@ Most stories are Jones's own, told to Jack Schwager, Tony Robbins and interviewe
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**35 episodes** across 2 sections.
+**37 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (18)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (17)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (19)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -52,8 +52,10 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1979 | 'Sold!' from across the pit | Jones's firsthand account · Market Wizards | Long about 400 July cotton contracts, Jones told his broker to bid 82.90 for 100 more as bravado. The Refco broker came running across the pit screaming 'Sold!' The trade went badly. | [Market Wizards excerpt](https://dokumen.pub/market-wizards-interviews-with-top-traders-0135560934.html) · [Blog excerpt](http://paul-tudor-jones-market-wizards.blogspot.com/2008/09/paul-tudor-jones-art-of-aggressive.html) |
 | 1979 | Losing two-thirds, then trading scared | Book profile | The cotton trade cost him about 65% of his and his customers' equity, after he'd been up around 300%; he nearly quit and came back thinking about losing money first. | [7 Circles](https://the7circles.uk/paul-tudor-jones-art-aggressive-trading/) · [Market Wizards PDF](https://www.valueplays.net/wp-content/uploads/41775536-Market-Wizards.pdf) |
 | 1980s | The class he adopted didn't improve | Jones's firsthand account · CBS | Jones said he threw everything at his adopted class, summer trips and after-school help, but after five years their grades were no better than average; that failure shaped Robin Hood's results focus. | [CBS News](https://www.cbsnews.com/news/modern-day-robin-hood/) |
+| 1982 | Left a month before the wedding | Jones's firsthand account · Buckley School speech | Jones told schoolboys that in 1982 his fiancée's father called a month before the wedding to say she wanted a break; he called it failure chasing him onto the right road. | [The Reformed Broker](https://thereformedbroker.com/2011/03/22/paul-tudor-jones-failure-chases-you-onto-the-right-road/) |
 | 1986 | A Sunday night 60 Minutes segment | Reporting · CBS | One Sunday in 1986 Jones watched a 60 Minutes story about a millionaire who adopted an inner-city class and decided to do the same. | [CBS News](https://www.cbsnews.com/news/60-minutes-story-inspired-billion-dollar-charity/) |
 | 1986 | Calling Eugene Lang the next day | Jones's firsthand account | Seeing Lang promise a Harlem class free college on 60 Minutes, Jones recognized a photo negative of his Curb Market rescue and called Lang the next day. | [Finwistic summary](https://www.finwistic.com/person/paul-tudor-jones) |
+| 1992 | Watching the Florida Bay fishery die | Reporting | Jones and George Barley started the Everglades Foundation after seeing the Florida Bay fishery collapse in 1992. | [InfluenceWatch](https://www.influencewatch.org/non-profit/everglades-foundation/) · [Everglades Foundation history](https://www.evergladesfoundation.org/post/the-history-of-everglades-restoration) |
 | 2000-01-13 | Interview in his Greenwich office | Recorded interview | In a 2000 interview at his Greenwich office he retraced Memphis University School, UVA and going to work for Eli Tullis, a fellow Virginia grad. | [Hedge Fund Alpha archive](https://hedgefundalpha.com/profiles/archives-rare-interview-with-paul-tudor-jones-ii/) |
 | 2009 | Telling the Tullis story to schoolkids | Recorded speech | Jones told the story of being fired by Eli Tullis in a 2009 speech to graduates of The Buckley School. | [TrailingStopLoss summary](https://trailingstoploss.com/traders/paul-tudor-jones/) |
 | 2011 | Lady Gaga at the gala | Reporting | Robin Hood's 2011 gala had Lady Gaga onstage and raised $47.4 million in one night. | [Octa Finance](https://www.octafinance.com/paul-tudor-jones/) |
